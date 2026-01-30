@@ -1,100 +1,100 @@
-# AED-I C Project Template
+# Template de Projeto C da AED-I
 
-This is a beginner-friendly C project template designed to help students perform C programming with modern tooling and best practices.
+Este é um template de projeto C amigável para iniciantes, projetado para ajudar estudantes a programar em C com ferramentas modernas e boas práticas.
 
-## Project Structure
+## Estrutura do Projeto
 
 ```
 .
-├── Makefile         # Build automation configuration
-├── README.md        # Project documentation (this file)
+├── Makefile         # Configuração de automação de build
+├── README.md        # Documentação do projeto (este arquivo)
 ├── src/
-│   └── main.c       # Main C source file
-└── build/           # Compiled binaries (created after building)
-    └── main         # Executable output
+│   └── main.c       # Arquivo principal em C
+└── build/           # Binários compilados (criado após o build)
+    └── main         # Executável gerado
 ```
 
-## Building the Project
+## Compilando o Projeto
 
-This project uses GNU Make to automate the build process. The compilation uses:
-- **Compiler**: clang
-- **C Standard**: C20 (`-std=c2x`)
-- **Flags**: `-Wall` (enable all warnings)
+Este projeto usa o GNU Make para automatizar o processo de build. A compilação utiliza:
+- **Compilador**: clang
+- **Padrão C**: C20 (`-std=c2x`)
+- **Flags**: `-Wall` (habilita todos os warnings)
 
-### Build Commands
+### Comandos de Build
 
 ```bash
-# Build the project (default target)
+# Compila o projeto (alvo padrão)
 make
 
-# Or explicitly run the 'all' target
+# Ou executa explicitamente o alvo 'all'
 make all
 
-# Clean up build artifacts
+# Limpa os artefatos de build
 make clean
 ```
 
-## Running the Project
+## Executando o Projeto
 
 ```bash
-# Build and run in one command
+# Compila e executa em um comando
 make run
 
-# Or run the executable directly (after building)
+# Ou executa diretamente o binário (após compilar)
 ./build/main
 ```
 
-## Makefile Targets
+## Alvos do Makefile
 
-| Target | Description |
-|--------|-------------|
-| `all` | Compiles the project and creates the executable |
-| `run` | Builds the project and runs the executable |
-| `clean` | Removes the `build/` directory |
+| Alvo | Descrição |
+|------|-----------|
+| `all` | Compila o projeto e cria o executável |
+| `run` | Compila o projeto e executa o programa |
+| `clean` | Remove o diretório `build/` |
 
-## Learning Objectives
+## Objetivos de Aprendizagem
 
-This template demonstrates:
-- ✅ Modern C (C20 standard)
-- ✅ Makefile basics for build automation
-- ✅ Compiler flags and warnings
-- ✅ Project directory organization
-- ✅ Creating and running executables
+Este template demonstra:
+- ✅ C moderno (padrão C20)
+- ✅ Fundamentos de Makefile para automação de build
+- ✅ Flags de compilador e warnings
+- ✅ Organização de diretórios do projeto
+- ✅ Criação e execução de executáveis
 
-## Getting Started
+## Primeiros Passos
 
-1. **Edit** `src/main.c` with your C code
-2. **Build** with `make`
-3. **Run** with `./build/main`
-4. **Clean up** with `make clean`
+1. **Edite** `src/main.c` com seu código em C
+2. **Compile** com `make`
+3. **Execute** com `./build/main`
+4. **Limpe** com `make clean`
 
-## Tips for Learners
+## Dicas para Estudantes
 
-- Always compile with warning flags (`-Wall`) to catch potential bugs
-- Use a modern C standard like C20 to learn current best practices
-- Keep your source files in the `src/` directory
-- Use `make clean` before major changes to ensure a fresh build
-- Study the `Makefile` to understand how compilation commands are automated
+- Sempre compile com warnings (`-Wall`) para capturar possíveis bugs
+- Use um padrão moderno como C20 para aprender boas práticas atuais
+- Mantenha seus arquivos fonte no diretório `src/`
+- Use `make clean` antes de mudanças grandes para garantir um build limpo
+- Estude o `Makefile` para entender como a compilação é automatizada
 
-## Development Environment
+## Ambiente de Desenvolvimento
 
-This project is configured to run in a **VS Code Dev Container** using Docker and Alpine Linux. The development environment includes a comprehensive set of tools and libraries for C development.
+Este projeto está configurado para rodar em um **Dev Container do VS Code** usando Docker e Alpine Linux. O ambiente inclui um conjunto completo de ferramentas e bibliotecas para desenvolvimento em C.
 
-### Development Tools
+### Ferramentas de Desenvolvimento
 
-| Tool | Purpose |
-|------|---------|
-| **clang** | Modern C compiler with excellent diagnostics |
-| **build-base** | Core build tools (gcc, make, libc development files) |
-| **cmake** | Advanced build system for larger projects |
-| **git** | Version control system |
-| **gdb** | GNU Debugger for debugging executables |
-| **clang-extra-tools** | Additional clang utilities and linters |
-| **valgrind** | Memory profiling and debugging tool to detect memory leaks |
+| Ferramenta | Finalidade |
+|-----------|------------|
+| **clang** | Compilador C moderno com ótimos diagnósticos |
+| **build-base** | Ferramentas básicas de build (gcc, make, libc dev) |
+| **cmake** | Sistema de build avançado para projetos maiores |
+| **git** | Sistema de controle de versão |
+| **gdb** | Depurador GNU para executáveis |
+| **clang-extra-tools** | Utilitários e linters adicionais do clang |
+| **valgrind** | Profiling de memória e detecção de vazamentos |
 
-### Development Environment Setup
+### Configuração do Ambiente
 
-To run this project:
-1. Open in VS Code with Dev Containers extension installed
-2. The `.devcontainer/` folder configures the Docker environment automatically
-3. All tools are pre-installed and ready to use
+Para rodar este projeto:
+1. Abra no VS Code com a extensão Dev Containers instalada
+2. A pasta `.devcontainer/` configura o ambiente Docker automaticamente
+3. Todas as ferramentas já vêm instaladas e prontas para uso
