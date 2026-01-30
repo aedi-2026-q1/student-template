@@ -1,4 +1,4 @@
-# AED-I Student C Project Template
+# AED-I C Project Template
 
 This is a beginner-friendly C project template designed to help students perform C programming with modern tooling and best practices.
 
